@@ -1,0 +1,9 @@
+{
+  "extends": "strict",
+  "overrides": [
+    {
+      "files": ["slides/**"],
+      "rules": { "design-system/no-unknown-classes": "off" }
+    }
+  ]
+}
